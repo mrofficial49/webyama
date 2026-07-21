@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Direktorat Hukum TNI AD</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+    background:#0B0B0B;
+    font-family:'Inter',sans-serif;
+}
+
+/* ================= HEADER ================= */
+
+.topHeader  {
+
+background:
+linear-gradient(
+180deg,
+#1A1A1A,
+#0E0E0E);
+
+border-bottom:3px solid #D4AF37;
+
+box-shadow:
+0 10px 35px rgba(0,0,0,.6);
+
+}
+
+.logo{
+
+width:82px;
+height:82px;
+
+background:white;
+
+border-radius:50%;
+
+padding:6px;
+
+border:3px solid #D4AF37;
+
+box-shadow:
+0 0 20px rgba(212,175,55,.35);
+
+}
+
+.brand{
+
+font-family:'Rajdhani',sans-serif;
+font-size:18px;
+font-weight:700;
+color:white;
+
+letter-spacing:1px;
+
+}
+
+.brand small{
+
+display:block;
+
+font-size:13px;
+
+color:#D4AF37;
+
+letter-spacing:2px;
+
+}
+
+.main-title{
+
+font-family:'Rajdhani',sans-serif;
+
+font-size:40px;
+
+font-weight:700;
+
+color:white;
+
+letter-spacing:3px;
+
+text-transform:uppercase;
+
+}
+
+.sub-title{
+
+font-family:'Rajdhani',sans-serif;
+
+font-size:20px;
+
+letter-spacing:6px;
+
+color:#D4AF37;
+
+}
+
+.contact-box{
+
+background:#1E1E1E;
+
+border:1px solid rgba(212,175,55,.35);
+
+border-radius:12px;
+
+padding:15px;
+
+}
+
+.contact-box i{
+
+color:#D4AF37;
+
+}
+
+.social{
+
+width:42px;
+
+height:42px;
+
+display:inline-flex;
+
+justify-content:center;
+
+align-items:center;
+
+border-radius:50%;
+
+border:1px solid #D4AF37;
+
+color:#D4AF37;
+
+text-decoration:none;
+
+transition:.3s;
+
+}
+
+.social:hover{
+
+background:#D4AF37;
+
+color:black;
+
+transform:translateY(-3px);
+
+box-shadow:0 0 15px rgba(212,175,55,.5);
+
+}
+
+.gold-line{
+
+height:2px;
+
+background:linear-gradient(to right,
+transparent,
+#D4AF37,
+transparent);
+
+}
+
+/* crousel */
+
+.hero-img{
+
+height:400px;
+
+object-fit:cover;
+
+animation:zoom 15s infinite;
+
+}
+
+.overlay{
+
+position:absolute;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+background:linear-gradient(
+
+180deg,
+
+rgba(0,0,0,.65),
+
+rgba(0,0,0,.55),
+
+rgba(0,0,0,.80)
+
+);
+
+}
+
+.carousel-caption{
+
+bottom:22%;
+
+z-index:5;
+
+}
+
+.carousel-caption h1{
+
+font-size:60px;
+
+font-weight:700;
+
+letter-spacing:3px;
+
+text-transform:uppercase;
+
+text-shadow:0 5px 20px black;
+
+}
+
+.carousel-caption p{
+
+font-size:22px;
+
+margin-top:15px;
+
+margin-bottom:30px;
+
+}
+
+.carousel-indicators button{
+
+width:14px;
+
+height:14px;
+
+border-radius:50%;
+
+background:#D4AF37;
+
+}
+
+.btn-warning{
+
+background:#D4AF37;
+
+border:none;
+
+color:black;
+
+font-weight:bold;
+
+}
+
+.btn-warning:hover{
+
+background:white;
+
+color:black;
+
+}
+
+@keyframes zoom{
+
+0%{
+
+transform:scale(1);
+
+}
+
+100%{
+
+transform:scale(1.08);
+
+}
+
+}
+/* ================= NAVBAR ================= */
+
+.black-navbar{
+
+background:
+linear-gradient(180deg,#181818,#0E0E0E);
+
+border-top:2px solid #D4AF37;
+
+border-bottom:2px solid #D4AF37;
+
+}
+
+.navbar-brand{
+
+font-family:'Rajdhani',sans-serif;
+
+font-size:28px;
+
+letter-spacing:2px;
+
+}
+
+.nav-link{
+
+color:white !important;
+
+font-weight:600;
+
+margin:0 12px;
+
+letter-spacing:1px;
+
+position:relative;
+
+transition:.3s;
+
+}
+
+.nav-link:hover{
+
+color:#D4AF37 !important;
+
+}
+
+.nav-link::after{
+
+content:"";
+
+position:absolute;
+
+left:0;
+
+bottom:0;
+
+width:0;
+
+height:2px;
+
+background:#D4AF37;
+
+transition:.3s;
+
+}
+
+.nav-link:hover::after{
+
+width:100%;
+
+}
+
+.dropdown-menu{
+
+background:#1A1A1A;
+
+border:1px solid #D4AF37;
+
+}
+
+.dropdown-item{
+
+color:white;
+
+}
+
+.dropdown-item:hover{
+
+background:#D4AF37;
+
+color:black;
+
+}
+
+.form-control{
+
+border-radius:30px;
+
+}
+
+.btn-warning{
+
+background:#D4AF37;
+
+border:none;
+
+color:black;
+
+font-weight:bold;
+
+}
+
+.btn-warning:hover{
+
+background:white;
+
+color:black;
+
+}
+
+.btn-outline-warning{
+
+border-color:#D4AF37;
+
+color:#D4AF37;
+
+}
+
+.btn-outline-warning:hover{
+
+background:#D4AF37;
+
+color:black;
+
+}
+
+/*================ HERO =================*/
+
+.hero-blackops{
+
+background:
+
+linear-gradient(
+135deg,
+#111111,
+#1B1B1B,
+#101010);
+
+padding:80px 0;
+
+border-top:2px solid #D4AF37;
+
+border-bottom:2px solid #D4AF37;
+
+box-shadow:0 10px 35px rgba(0,0,0,.5);
+
+}
+
+.hero-blackops h1{
+
+font-family:'Rajdhani',sans-serif;
+
+letter-spacing:2px;
+
+}
+
+.hero-blackops p{
+
+line-height:1.9;
+
+color:#d8d8d8;
+
+}
+
+.hero-img{
+
+max-height:420px;
+
+filter:drop-shadow(0 10px 25px rgba(212,175,55,.25));
+
+transition:.4s;
+
+}
+
+.hero-img:hover{
+
+transform:scale(1.04);
+
+}
+
+.btn-warning{
+
+background:#D4AF37;
+
+color:#000;
+
+border:none;
+
+font-weight:bold;
+
+}
+
+.btn-warning:hover{
+
+background:#F5D76E;
+
+}
+
+.btn-outline-warning{
+
+border:2px solid #D4AF37;
+
+color:#D4AF37;
+
+}
+
+.btn-outline-warning:hover{
+
+background:#D4AF37;
+
+color:#000;
+
+}
+
+/* footer */
+</style>
+
+</head>
+
+<body>
+
+<div class="topHeader">
+
+<div class="container py-3">
+
+<div class="row align-items-center">
+
+<!-- Logo -->
+
+<div class="col-lg-3">
+
+<div class="d-flex align-items-center">
+
+<img src="chk1.png" class="logo">
+
+<div class="ms-3">
+
+<div class="brand">
+
+KORPS HUKUM
+
+<small>TNI ANGKATAN DARAT</small>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Judul -->
+
+<div class="col-lg-6 text-center">
+
+<div class="main-title">
+
+DIREKTORAT HUKUM
+
+</div>
+
+<div class="text-white fs-5">
+
+Tentara Nasional Indonesia Angkatan Darat
+
+</div>
+
+<div class="sub-title mt-2">
+
+SATYA WIRA WIBAWA
+
+</div>
+
+</div>
+
+<!-- Kontak -->
+
+<div class="col-lg-3">
+
+<div class="text-center text-lg-end">
+
+<div class="text-light mb-3">
+
+<i class="bi bi-telephone-fill me-2"></i>
+
+(021) 1234-5678
+
+</div>
+
+<a href="#" class="social me-2">
+
+<i class="bi bi-facebook"></i>
+
+</a>
+
+<a href="#" class="social me-2">
+
+<i class="bi bi-instagram"></i>
+
+</a>
+
+<a href="#" class="social">
+
+<i class="bi bi-youtube"></i>
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="gold-line"></div>
+
+</div>
+
+<!-- ================= HERO CAROUSEL ================= -->
+
+<div id="heroCarousel" class="carousel slide carousel-fade shadow-lg" data-bs-ride="carousel">
+
+    <!-- Indicator -->
+
+    <div class="carousel-indicators">
+
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+
+    </div>
+
+    <div class="carousel-inner">
+
+        <!-- Slide 1 -->
+
+        <div class="carousel-item active">
+
+            <img src="BANNER1.png" class="d-block w-100 hero-img">
+
+            <div class="overlay"></div>
+
+            <div class="carousel-caption">
+
+                <h1>
+                    TEGAKAN HUKUM UNTUK INDONESIA MAJU
+                </h1>
+
+            </div>
+
+        </div>
+
+        <!-- Slide 2 -->
+
+        <div class="carousel-item">
+
+            <img src="BANNER2.png" class="d-block w-100 hero-img">
+
+            <div class="overlay"></div>
+
+            <div class="carousel-caption">
+
+                <h1>Kegiatan Direktorat Hukum</h1>
+
+                <p>
+                    Dokumentasi kegiatan dan pembinaan hukum di lingkungan TNI AD.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Slide 3 -->
+
+        <div class="carousel-item">
+
+            <img src="BANNER3.png   " class="d-block w-100 hero-img">
+
+            <div class="overlay"></div>
+
+            <div class="carousel-caption">
+
+                <h1>Melayani Dengan Integritas</h1>
+
+                <p>
+                    Mewujudkan penegakan hukum yang profesional dan terpercaya.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Prev -->
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+
+        <span class="carousel-control-prev-icon"></span>
+
+    </button>
+
+    <!-- Next -->
+
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+
+        <span class="carousel-control-next-icon"></span>
+
+    </button>
+
+</div>
+
+<!-- ================= NAVBAR ================= -->
+
+<div class="navbar navbar-expand-lg navbar-dark black-navbar sticky-top shadow-lg">
+
+    <div class="container">
+
+        <!-- Logo -->
+        <a class="navbar-brand fw-bold" href="#">
+            <i class="bi bi-shield-fill-check text-warning me-2"></i>
+            DITKUMAD
+        </a>
+
+        <!-- Toggle -->
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+
+            <!-- Menu -->
+            <ul class="navbar-nav mx-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" target="contentFrame">
+                        HOME
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">
+                        TENTANG
+                    </a>
+                </li>
+
+                <li class="nav-item dropdown">
+
+                    <a class="nav-link dropdown-toggle"
+                        href="#"
+                        data-bs-toggle="dropdown">
+
+                        MENU LAINYA
+
+                    </a>
+
+                    <ul class="dropdown-menu dropdown-menu-dark">
+
+                        <li>
+                            <a class="dropdown-item" href="#">
+                                KATALOG
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="#">
+                                KONTAK
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </li>
+
+            </ul>
+
+            <!-- Search -->
+
+            <form class="d-flex me-3">
+
+                <input class="form-control bg-dark border-secondary text-light"
+                    type="search"
+                    placeholder="Cari...">
+
+                <button class="btn btn-outline-warning ms-2">
+
+                    <i class="bi bi-search"></i>
+
+                </button>
+
+            </form>
+
+            <!-- Login -->
+
+            <a href="login.html" class="btn btn-warning fw-bold px-4">
+
+                LOGIN
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= HERO SECTION ================= -->
+
+<!-- <div class="hero-blackops py-5"> -->
+
+    <div class="container my-4">
+
+    <iframe
+        id="contentFrame"
+        src="home.html"
+        width="100%"
+        height="900"
+        frameborder="0">
+    </iframe>
+
+</div>
+  
+
+<!-- </div> -->
+
+<!-- ================= FOOTER ================= -->
+
+<div class="footer-blackops mt-5">
+
+<div class="row">
+
+    <!-- Copyright -->
+
+    <div class="footer-bottom text-center py-3">
+
+        <strong>© 2026 Direktorat Hukum TNI Angkatan Darat</strong>
+
+    </div>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
